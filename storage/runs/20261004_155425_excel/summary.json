@@ -1,0 +1,19 @@
+{
+  "run_folder": "D:\\Dev Personal\\mailguy\\kimi\\MailGuy\\storage\\runs\\20261004_155425_excel",
+  "finished_at": "2026-10-04T15:54:27",
+  "events": [
+    {
+      "item": "Sales_Report_JanSep_2025.xlsx",
+      "status": "processed",
+      "detail": "4390→4303 rows, 87 dupes removed, 63 anomalies, cleaned -> D:\\Dev Personal\\mailguy\\kimi\\MailGuy\\storage\\outputs\\excel_cleaned\\Sales_Report_JanSep_2025_CLEANED.xlsx",
+      "time": "2026-10-04T15:54:26"
+    }
+  ],
+  "pipeline": "excel",
+  "sender": "jane.demo@example.com",
+  "file": "Sales_Report_JanSep_2025.xlsx",
+  "profile": "Sales Report",
+  "rows": 4303,
+  "anomalies": 63,
+  "escalated": false
+}

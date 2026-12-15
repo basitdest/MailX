@@ -1,0 +1,9 @@
+{
+  "invoice_number": "INV-2042",
+  "invoice_date": "2025-09-18",
+  "billed_to": "Globex Ltd",
+  "currency": "USD",
+  "_extraction": "simulation-fallback",
+  "_source_file": "Invoice_INV-2042_Globex.pdf",
+  "_raw_text_preview": "INVOICE\nInvoice No: INV-2042\nInvoice Date: 2025-09-18\nBill To: Globex Ltd\nDescription\nQty\nAmount\nHardware maintenance Q3\n1\n$3,200.00\nThank you for your business."
+}

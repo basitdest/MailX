@@ -1,0 +1,10 @@
+{
+  "invoice_number": "INV-2041",
+  "invoice_date": "2025-09-14",
+  "billed_to": "Acme Corporation",
+  "total_amount": "10,700.00",
+  "currency": "USD",
+  "_extraction": "simulation-fallback",
+  "_source_file": "Invoice_INV-2041_Acme.pdf",
+  "_raw_text_preview": "INVOICE\nInvoice No: INV-2041\nInvoice Date: 2025-09-14\nBill To: Acme Corporation\nDescription\nQty\nAmount\nConsulting services (Sep)\n40\n$6,800.00\nSoftware licence, annual\n1\n$2,400.00\nOn-site training day\n2\n$1,500.00\nTotal Amount Due: $10,700.00\nThank you for your business."
+}

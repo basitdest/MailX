@@ -1,0 +1,21 @@
+15:54:24  INFO     === MailGuy v1.0.0 | PDF pipeline | trigger: 'Process PDF MailGuy' ===
+15:54:24  INFO     1 matching email(s) found
+15:54:24  INFO     From: Jane Demo <jane.demo@example.com> | Subject: Process PDF MailGuy
+15:54:24  INFO     Saved attachment -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf\attachments\Invoice_INV-2041_Acme.pdf
+15:54:24  WARNING  DocuExtract SIMULATION mode (set simulation_mode=false in production)
+15:54:24  INFO     [PROCESSED] Invoice_INV-2041_Acme.pdf — JSON -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\outputs\pdf_json\Invoice_INV-2041_Acme.json | CSV -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\outputs\pdf_json\Invoice_INV-2041_Acme.csv
+15:54:24  INFO     Saved attachment -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf\attachments\Invoice_INV-2042_Globex.pdf
+15:54:25  WARNING  DocuExtract SIMULATION mode (set simulation_mode=false in production)
+15:54:25  INFO     [SCHEMA_MISMATCH] Invoice_INV-2042_Globex.pdf — missing keys: total_amount
+15:54:25  INFO     Saved output -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf\outputs\escalation.eml
+15:54:25  WARNING  ESCALATION (dry-run, saved): Schema mismatch in 'Invoice_INV-2042_Globex.pdf'
+15:54:25  INFO     [ESCALATED] escalation — Schema mismatch in 'Invoice_INV-2042_Globex.pdf'
+15:54:25  INFO     Saved attachment -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf\attachments\Scanned_Legacy_Document.pdf
+15:54:25  WARNING  DocuExtract SIMULATION mode (set simulation_mode=false in production)
+15:54:25  INFO     [EMPTY    ] Scanned_Legacy_Document.pdf — DocuExtract returned nothing
+15:54:25  INFO     Saved output -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf\outputs\escalation.eml
+15:54:25  WARNING  ESCALATION (dry-run, saved): Empty extraction for 'Scanned_Legacy_Document.pdf'
+15:54:25  INFO     [ESCALATED] escalation — Empty extraction for 'Scanned_Legacy_Document.pdf'
+15:54:25  WARNING  dry_run=true -> reply NOT sent; saved to run folder instead.
+15:54:25  INFO     Reply saved -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf\reply.eml
+15:54:25  INFO     Run complete. Workspace: D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424_pdf

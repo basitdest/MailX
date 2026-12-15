@@ -1,0 +1,19 @@
+From: MailGuy Operations Bot <your.email@gmail.com>
+To: operations@northwind-analytics.com
+Subject:
+ [MailGuy ESCALATION] Empty extraction for 'Scanned_Legacy_Document.pdf'
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Reason : Empty extraction for 'Scanned_Legacy_Document.pdf'
+
+Context:
+{
+  "file": "Scanned_Legacy_Document.pdf",
+  "sender": "jane.demo@example.com"
+}
+
+Run folder: D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155424=
+_pdf
+Time      : 2026-10-04T15:54:25

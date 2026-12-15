@@ -1,0 +1,148 @@
+{
+  "_readme": "MailX master configuration. Every behaviour (triggers, reply wording, business rules, escalation, storage) is controlled here. Edit values, save, re-run. No code changes needed for routine tuning.",
+  "mailbox": {
+    "imap_host": "imap.gmail.com",
+    "imap_port": 993,
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "a.basit.automate@gmail.com",
+    "password": "csur spqh zytr anec",
+    "from_name": "Abdul Basit",
+    "search_folder": "INBOX",
+    "only_unseen": false,
+    "mark_seen_after_processing": true,
+    "max_emails_per_run": 5,
+    "dry_run": false,
+    "_dry_run_note": "dry_run=true means NO live mailbox is touched and replies are saved as .eml files in the run folder instead of being sent. Set to false once credentials are filled in."
+  },
+  "rules": {
+    "pdf_trigger_subject": "Process PDF MailX",
+    "excel_trigger_subject": "Normalize Excel MailX",
+    "subject_match": "contains",
+    "pdf_allowed_extensions": [
+      ".pdf"
+    ],
+    "excel_allowed_extensions": [
+      ".xlsx",
+      ".csv"
+    ]
+  },
+  "docuextract": {
+    "simulation_mode": false,
+    "_simulation_note": "simulation_mode=true lets you rehearse the full demo without DocuExtract installed (it uses a built-in text fallback). Set to false in production so MailX calls the real DocuExtract CLI below.",
+    "command": "docuextract {pdf_path}",
+    "result_extension": ".txt",
+    "result_folder": "storage/outputs/pdf_json",
+    "expected_keys": [
+      "invoice_number",
+      "invoice_date",
+      "total_amount"
+    ],
+    "also_export_csv": true,
+    "timeout_seconds": 120
+  },
+  "excel": {
+    "cleaned_output_folder": "storage/outputs/excel_cleaned",
+    "attach_cleaned_file_to_reply": true,
+    "normalization": {
+      "trim_whitespace": true,
+      "collapse_internal_spaces": true,
+      "standardize_column_names": true,
+      "remove_duplicate_rows": true,
+      "title_case_text_columns": [
+        "customer_name",
+        "city",
+        "region",
+        "sales_rep"
+      ],
+      "coerce_dates": [
+        "order_date"
+      ],
+      "date_output_format": "%Y-%m-%d",
+      "coerce_numbers": [
+        "quantity",
+        "unit_price",
+        "discount",
+        "revenue"
+      ]
+    },
+    "anomaly_detection": {
+      "enabled": true,
+      "iqr_multiplier": 2.0,
+      "numeric_columns": [
+        "quantity",
+        "unit_price",
+        "revenue"
+      ],
+      "flag_negative_in": [
+        "quantity",
+        "unit_price",
+        "revenue"
+      ],
+      "flag_future_dates_in": [
+        "order_date"
+      ],
+      "method": "log_iqr",
+      "_method_note": "log_iqr compares in log space - robust for skewed money/volume columns; use 'iqr' for plain linear fences."
+    },
+    "profiles": [
+      {
+        "_comment": "Filename decides the business profile. First profile whose 'match' text appears in the attachment filename wins. Add your own profiles here.",
+        "match": "sales",
+        "label": "Sales Report",
+        "insights": [
+          "totals",
+          "top_products",
+          "top_regions",
+          "top_reps",
+          "monthly_trend",
+          "avg_order_value"
+        ],
+        "revenue_column": "revenue",
+        "product_column": "product",
+        "region_column": "region",
+        "rep_column": "sales_rep",
+        "date_column": "order_date",
+        "top_n": 5
+      },
+      {
+        "match": "",
+        "label": "Generic Dataset",
+        "insights": [
+          "totals",
+          "column_profile"
+        ],
+        "top_n": 5
+      }
+    ]
+  },
+  "reply": {
+    "company_name": "Northwind Analytics",
+    "bot_signature": "MailX | Intelligent Email Operations",
+    "greeting_style": "Hi {sender_name},",
+    "pdf_subject_prefix": "Re: Your documents have been processed",
+    "excel_subject_prefix": "Re: Sales Report - Normalization & Insights",
+    "footer_note": "This is an automated message from MailX. Reply to this thread if anything looks off - a human will pick it up.",
+    "escalation_wording": "Please note: one or more items could not be fully verified and have been escalated to our operations team. A specialist will follow up shortly.",
+    "max_rows_previewed_in_email": 10,
+    "include_json_preview_in_email": true
+  },
+  "escalation": {
+    "enabled": true,
+    "recipients": [
+      "operations@northwind-analytics.com"
+    ],
+    "subject_prefix": "[MailX ESCALATION]",
+    "trigger_on_empty_pdf_result": true,
+    "trigger_on_missing_expected_keys": true,
+    "trigger_on_unreadable_attachment": true,
+    "trigger_on_empty_excel_after_cleaning": true
+  },
+  "storage": {
+    "runs_folder": "storage/runs",
+    "master_index": "storage/index.jsonl",
+    "keep_email_copy": true,
+    "keep_attachments": true,
+    "keep_outputs": true
+  }
+}

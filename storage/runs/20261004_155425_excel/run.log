@@ -1,0 +1,11 @@
+15:54:25  INFO     === MailGuy v1.0.0 | Excel pipeline | trigger: 'Normalize Excel MailGuy' ===
+15:54:25  INFO     1 matching email(s) found
+15:54:25  INFO     From: Jane Demo <jane.demo@example.com> | Subject: Normalize Excel MailGuy
+15:54:25  INFO     Saved attachment -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155425_excel\attachments\Sales_Report_JanSep_2025.xlsx
+15:54:25  INFO     Filename 'Sales_Report_JanSep_2025.xlsx' matched profile 'Sales Report'
+15:54:26  INFO     Anomaly scan complete: 63 finding(s)
+15:54:26  INFO     Saved output -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155425_excel\outputs\Sales_Report_JanSep_2025_insights.json
+15:54:26  INFO     [PROCESSED] Sales_Report_JanSep_2025.xlsx — 4390→4303 rows, 87 dupes removed, 63 anomalies, cleaned -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\outputs\excel_cleaned\Sales_Report_JanSep_2025_CLEANED.xlsx
+15:54:27  WARNING  dry_run=true -> reply NOT sent; saved to run folder instead.
+15:54:27  INFO     Reply saved -> D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155425_excel\reply.eml
+15:54:27  INFO     Run complete. Workspace: D:\Dev Personal\mailguy\kimi\MailGuy\storage\runs\20261004_155425_excel

@@ -1,0 +1,501 @@
+{
+  "normalization": {
+    "rows_before": 4390,
+    "whitespace_cleaned": true,
+    "duplicates_removed": 87,
+    "rows_after": 4303
+  },
+  "insights": {
+    "profile": "Sales Report",
+    "row_count": 4303,
+    "column_count": 12,
+    "total_revenue": 11498631.64,
+    "currency": "USD",
+    "top_products": [
+      {
+        "name": "Alpha Laptop",
+        "value": 4447157.86
+      },
+      {
+        "name": "Beta Monitor",
+        "value": 1834524.49
+      },
+      {
+        "name": "Theta Printer",
+        "value": 1745970.15
+      },
+      {
+        "name": "Epsilon Dock",
+        "value": 926966.2
+      },
+      {
+        "name": "Kappa SSD",
+        "value": 744529.74
+      }
+    ],
+    "top_regions": [
+      {
+        "name": "North",
+        "value": 2910613.58
+      },
+      {
+        "name": "West",
+        "value": 2480549.71
+      },
+      {
+        "name": "Central",
+        "value": 2266552.66
+      },
+      {
+        "name": "South",
+        "value": 2050714.66
+      },
+      {
+        "name": "East",
+        "value": 1790201.03
+      }
+    ],
+    "top_reps": [
+      {
+        "name": "Brian Lee",
+        "value": 2063510.02
+      },
+      {
+        "name": "Carla Mendes",
+        "value": 2014306.8
+      },
+      {
+        "name": "Grace Liu",
+        "value": 1568607.7
+      },
+      {
+        "name": "Henry Ford",
+        "value": 1393039.19
+      },
+      {
+        "name": "Alice Johnson",
+        "value": 1378929.79
+      }
+    ],
+    "monthly_trend": [
+      {
+        "month": "2025-01",
+        "value": 1487989.41
+      },
+      {
+        "month": "2025-02",
+        "value": 907587.03
+      },
+      {
+        "month": "2025-03",
+        "value": 1748443.97
+      },
+      {
+        "month": "2025-04",
+        "value": 992271.17
+      },
+      {
+        "month": "2025-05",
+        "value": 983378.3
+      },
+      {
+        "month": "2025-06",
+        "value": 2298582.01
+      },
+      {
+        "month": "2025-07",
+        "value": 1122861.83
+      },
+      {
+        "month": "2025-08",
+        "value": 1230522.47
+      },
+      {
+        "month": "2025-09",
+        "value": 709445.87
+      }
+    ],
+    "trend_change_pct": -52.3,
+    "avg_order_value": 2672.24
+  },
+  "anomalies": [
+    {
+      "row": 4,
+      "column": "quantity",
+      "value": "513",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 63,
+      "column": "quantity",
+      "value": "815",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 149,
+      "column": "quantity",
+      "value": "412",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 176,
+      "column": "quantity",
+      "value": "769",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 597,
+      "column": "quantity",
+      "value": "627",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 1012,
+      "column": "quantity",
+      "value": "562",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 1147,
+      "column": "quantity",
+      "value": "893",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 1529,
+      "column": "quantity",
+      "value": "535",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 1568,
+      "column": "quantity",
+      "value": "477",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 2716,
+      "column": "quantity",
+      "value": "797",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 3002,
+      "column": "quantity",
+      "value": "739",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 3025,
+      "column": "quantity",
+      "value": "562",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 3541,
+      "column": "quantity",
+      "value": "807",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 3741,
+      "column": "quantity",
+      "value": "689",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 3786,
+      "column": "quantity",
+      "value": "653",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 3915,
+      "column": "quantity",
+      "value": "628",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 4182,
+      "column": "quantity",
+      "value": "517",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 4269,
+      "column": "quantity",
+      "value": "646",
+      "reason": "statistical outlier vs. normal range [0.33 \u2026 81.00]"
+    },
+    {
+      "row": 1337,
+      "column": "unit_price",
+      "value": 19374.8,
+      "reason": "statistical outlier vs. normal range [7.08 \u2026 4,672.13]"
+    },
+    {
+      "row": 1761,
+      "column": "unit_price",
+      "value": 51116.0,
+      "reason": "statistical outlier vs. normal range [7.08 \u2026 4,672.13]"
+    },
+    {
+      "row": 2089,
+      "column": "unit_price",
+      "value": 14300.0,
+      "reason": "statistical outlier vs. normal range [7.08 \u2026 4,672.13]"
+    },
+    {
+      "row": 3132,
+      "column": "unit_price",
+      "value": 48153.2,
+      "reason": "statistical outlier vs. normal range [7.08 \u2026 4,672.13]"
+    },
+    {
+      "row": 3398,
+      "column": "unit_price",
+      "value": 6443.200000000001,
+      "reason": "statistical outlier vs. normal range [7.08 \u2026 4,672.13]"
+    },
+    {
+      "row": 4282,
+      "column": "unit_price",
+      "value": 47944.0,
+      "reason": "statistical outlier vs. normal range [7.08 \u2026 4,672.13]"
+    },
+    {
+      "row": 4,
+      "column": "revenue",
+      "value": 109740.96,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 63,
+      "column": "revenue",
+      "value": 300783.9,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 149,
+      "column": "revenue",
+      "value": 70163.6,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 176,
+      "column": "revenue",
+      "value": 138320.03,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 597,
+      "column": "revenue",
+      "value": 236184.63,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 1012,
+      "column": "revenue",
+      "value": 117896.36,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 1147,
+      "column": "revenue",
+      "value": 118072.46,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 1337,
+      "column": "revenue",
+      "value": 116248.8,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 1529,
+      "column": "revenue",
+      "value": 194108.7,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 1568,
+      "column": "revenue",
+      "value": 75399.39,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 1761,
+      "column": "revenue",
+      "value": 255580.0,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 2089,
+      "column": "revenue",
+      "value": 100100.0,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 2716,
+      "column": "revenue",
+      "value": 134732.85,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3002,
+      "column": "revenue",
+      "value": 158168.17,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3025,
+      "column": "revenue",
+      "value": 199088.5,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3132,
+      "column": "revenue",
+      "value": 240766.0,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3541,
+      "column": "revenue",
+      "value": 63704.58,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3741,
+      "column": "revenue",
+      "value": 325518.05,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3786,
+      "column": "revenue",
+      "value": 835160.88,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 3915,
+      "column": "revenue",
+      "value": 84823.96,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 4182,
+      "column": "revenue",
+      "value": 230649.21,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 4282,
+      "column": "revenue",
+      "value": 335608.0,
+      "reason": "statistical outlier vs. normal range [20.19 \u2026 35,716.51]"
+    },
+    {
+      "row": 533,
+      "column": "quantity",
+      "value": "-4",
+      "reason": "negative value"
+    },
+    {
+      "row": 686,
+      "column": "quantity",
+      "value": "-1",
+      "reason": "negative value"
+    },
+    {
+      "row": 1353,
+      "column": "quantity",
+      "value": "-1",
+      "reason": "negative value"
+    },
+    {
+      "row": 1480,
+      "column": "quantity",
+      "value": "-3",
+      "reason": "negative value"
+    },
+    {
+      "row": 1743,
+      "column": "quantity",
+      "value": "-2",
+      "reason": "negative value"
+    },
+    {
+      "row": 3701,
+      "column": "quantity",
+      "value": "-1",
+      "reason": "negative value"
+    },
+    {
+      "row": 533,
+      "column": "revenue",
+      "value": -569.28,
+      "reason": "negative value"
+    },
+    {
+      "row": 686,
+      "column": "revenue",
+      "value": -43.0,
+      "reason": "negative value"
+    },
+    {
+      "row": 1353,
+      "column": "revenue",
+      "value": -48.46,
+      "reason": "negative value"
+    },
+    {
+      "row": 1480,
+      "column": "revenue",
+      "value": -137.85,
+      "reason": "negative value"
+    },
+    {
+      "row": 1743,
+      "column": "revenue",
+      "value": -470.04,
+      "reason": "negative value"
+    },
+    {
+      "row": 3701,
+      "column": "revenue",
+      "value": -493.84,
+      "reason": "negative value"
+    },
+    {
+      "row": 30,
+      "column": "order_date",
+      "value": "2027-03-15",
+      "reason": "date is in the future"
+    },
+    {
+      "row": 265,
+      "column": "order_date",
+      "value": "2027-03-15",
+      "reason": "date is in the future"
+    },
+    {
+      "row": 608,
+      "column": "order_date",
+      "value": "2027-03-15",
+      "reason": "date is in the future"
+    },
+    {
+      "row": 1582,
+      "column": "order_date",
+      "value": "2027-03-15",
+      "reason": "date is in the future"
+    },
+    {
+      "row": 2771,
+      "column": "order_date",
+      "value": "2027-03-15",
+      "reason": "date is in the future"
+    }
+  ]
+}

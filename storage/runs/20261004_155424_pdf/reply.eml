@@ -1,0 +1,107 @@
+From: MailGuy Operations Bot <your.email@gmail.com>
+To: jane.demo@example.com
+Subject: Re: Your documents have been processed =?utf-8?b?4oCU?= 1/3
+ document(s) extracted
+Date: Sun, 04 Oct 2026 15:54:25 -0000
+In-Reply-To: <selftest-1791111264.493911@demo.local>
+References: <selftest-1791111264.493911@demo.local>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6642035600906603337=="
+
+--===============6642035600906603337==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Jane Demo,
+
+Thank you =E2=80=94 MailGuy has processed 3 PDF attachment(s) from your email=
+. Here is the summary per document:
+
+--- Document 1: Invoice_INV-2041_Acme.pdf ---
+Status: extracted successfully
+Saved JSON: D:\Dev Personal\mailguy\kimi\MailGuy\storage\outputs\pdf_json\Inv=
+oice_INV-2041_Acme.json
+Saved CSV : D:\Dev Personal\mailguy\kimi\MailGuy\storage\outputs\pdf_json\Inv=
+oice_INV-2041_Acme.csv
+  =E2=80=A2 invoice_number: INV-2041
+  =E2=80=A2 invoice_date: 2025-09-14
+  =E2=80=A2 billed_to: Acme Corporation
+  =E2=80=A2 total_amount: 10,700.00
+  =E2=80=A2 currency: USD
+
+Extracted JSON (preview):
+{
+  "invoice_number": "INV-2041",
+  "invoice_date": "2025-09-14",
+  "billed_to": "Acme Corporation",
+  "total_amount": "10,700.00",
+  "currency": "USD",
+  "_extraction": "simulation-fallback",
+  "_source_file": "Invoice_INV-2041_Acme.pdf",
+  "_raw_text_preview": "INVOICE\nInvoice No: INV-2041\nInvoice Date: 2025-09-=
+14\nBill To: Acme Corporation\nDescription\nQty\nAmount\nConsulting services =
+(Sep)\n40\n$6,800.00\nSoftware licence, annual\n1\n$2,400.00\nOn-site trainin=
+g day\n2\n$1,500.00\nTotal Amount Due: $10,700.00\nThank you for your busines=
+s."
+}
+
+--- Document 2: Invoice_INV-2042_Globex.pdf ---
+Status: NEEDS REVIEW =E2=80=94 Extracted, but expected field(s) missing: tota=
+l_amount
+
+--- Document 3: Scanned_Legacy_Document.pdf ---
+Status: FAILED =E2=80=94 No readable content could be extracted from this PDF.
+
+
+Please note: one or more items could not be fully verified and have been esca=
+lated to our operations team. A specialist will follow up shortly.
+
+This is an automated message from MailGuy. Reply to this thread if anything l=
+ooks off - a human will pick it up.
+
+Best regards,
+MailGuy | Intelligent Email Operations
+Northwind Analytics
+
+--===============6642035600906603337==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial,sans-serif'><p>Hi Jane Demo,</p><p>Tha=
+nk you =E2=80=94 <b>MailGuy</b> has processed <b>3</b> PDF attachment(s) from=
+ your email. Per-document summary below.</p><h3 style=3D'margin-bottom:4px'>=
+=F0=9F=93=84 Document 1: Invoice_INV-2041_Acme.pdf</h3><p>Status: <b style=3D=
+'color:green'>Extracted successfully</b></p><ul><li><b>invoice_number</b>: IN=
+V-2041</li><li><b>invoice_date</b>: 2025-09-14</li><li><b>billed_to</b>: Acme=
+ Corporation</li><li><b>total_amount</b>: 10,700.00</li><li><b>currency</b>: =
+USD</li></ul><details><summary>Full extracted JSON</summary><pre style=3D'bac=
+kground:#f6f8fa;padding:8px'>{
+  &quot;invoice_number&quot;: &quot;INV-2041&quot;,
+  &quot;invoice_date&quot;: &quot;2025-09-14&quot;,
+  &quot;billed_to&quot;: &quot;Acme Corporation&quot;,
+  &quot;total_amount&quot;: &quot;10,700.00&quot;,
+  &quot;currency&quot;: &quot;USD&quot;,
+  &quot;_extraction&quot;: &quot;simulation-fallback&quot;,
+  &quot;_source_file&quot;: &quot;Invoice_INV-2041_Acme.pdf&quot;,
+  &quot;_raw_text_preview&quot;: &quot;INVOICE\nInvoice No: INV-2041\nInvoice=
+ Date: 2025-09-14\nBill To: Acme Corporation\nDescription\nQty\nAmount\nConsu=
+lting services (Sep)\n40\n$6,800.00\nSoftware licence, annual\n1\n$2,400.00\n=
+On-site training day\n2\n$1,500.00\nTotal Amount Due: $10,700.00\nThank you f=
+or your business.&quot;
+}</pre></details><h3 style=3D'margin-bottom:4px'>=F0=9F=93=84 Document 2: Inv=
+oice_INV-2042_Globex.pdf</h3><p>Status: <b style=3D'color:#d97706'>Needs revi=
+ew</b> =E2=80=94 Extracted, but expected field(s) missing: total_amount</p><h=
+3 style=3D'margin-bottom:4px'>=F0=9F=93=84 Document 3: Scanned_Legacy_Documen=
+t.pdf</h3><p>Status: <b style=3D'color:red'>Failed</b> =E2=80=94 No readable =
+content could be extracted from this PDF.</p><p style=3D'background:#fef3c7;p=
+adding:8px;border-left:4px solid #d97706'>=E2=9A=A0 Please note: one or more =
+items could not be fully verified and have been escalated to our operations t=
+eam. A specialist will follow up shortly.</p><hr><p style=3D'color:#888;font-=
+size:12px'>This is an automated message from MailGuy. Reply to this thread if=
+ anything looks off - a human will pick it up.</p><p>Best regards,<br><b>Mail=
+Guy | Intelligent Email Operations</b><br>Northwind Analytics</p></body></htm=
+l>
+
+--===============6642035600906603337==--

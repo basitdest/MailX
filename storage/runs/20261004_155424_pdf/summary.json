@@ -1,0 +1,40 @@
+{
+  "run_folder": "D:\\Dev Personal\\mailguy\\kimi\\MailGuy\\storage\\runs\\20261004_155424_pdf",
+  "finished_at": "2026-10-04T15:54:25",
+  "events": [
+    {
+      "item": "Invoice_INV-2041_Acme.pdf",
+      "status": "processed",
+      "detail": "JSON -> D:\\Dev Personal\\mailguy\\kimi\\MailGuy\\storage\\outputs\\pdf_json\\Invoice_INV-2041_Acme.json | CSV -> D:\\Dev Personal\\mailguy\\kimi\\MailGuy\\storage\\outputs\\pdf_json\\Invoice_INV-2041_Acme.csv",
+      "time": "2026-10-04T15:54:24"
+    },
+    {
+      "item": "Invoice_INV-2042_Globex.pdf",
+      "status": "schema_mismatch",
+      "detail": "missing keys: total_amount",
+      "time": "2026-10-04T15:54:25"
+    },
+    {
+      "item": "escalation",
+      "status": "escalated",
+      "detail": "Schema mismatch in 'Invoice_INV-2042_Globex.pdf'",
+      "time": "2026-10-04T15:54:25"
+    },
+    {
+      "item": "Scanned_Legacy_Document.pdf",
+      "status": "empty",
+      "detail": "DocuExtract returned nothing",
+      "time": "2026-10-04T15:54:25"
+    },
+    {
+      "item": "escalation",
+      "status": "escalated",
+      "detail": "Empty extraction for 'Scanned_Legacy_Document.pdf'",
+      "time": "2026-10-04T15:54:25"
+    }
+  ],
+  "pipeline": "pdf",
+  "sender": "jane.demo@example.com",
+  "documents": 3,
+  "escalated": true
+}
